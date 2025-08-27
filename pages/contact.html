@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact LBEF Sports - Get in touch with our team">
+    <title>Contact Us | LBEF Sports</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/contact.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+<header>
+    <nav class="navbar sticky">
+        <div class="nav-brand">
+            <a href="../index.html">
+                <img src="../assets/images/logo.png" alt="LBEF Campus Logo" class="logo">
+            </a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Toggle Navigation">
+            <span class="hamburger"></span>
+        </button>
+
+        <div class="nav-menu">
+            <ul class="nav-list">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="..#" class="dropdown-toggle">About</a>
+                    <ul class="dropdown-menu">
+                                            <li><a href="../pages/history.html">History</a></li>
+                    <li><a href="../pages/vision.html">Vision & Mission</a></li>
+                    <li><a href="../pages/committee.html">Committee</a></li>
+                    </ul>
+                </li>
+                                    <li class="dropdown">
+                    <a href="..#" class="dropdown-toggle">Sports</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../pages/football.html">Football</a></li>
+                        <li><a href="../pages/basketball.html">Basketball</a></li>
+                        <li><a href="../pages/volleyball.html">Volleyball</a></li>
+                        <li><a href="../pages/cricket.html">Cricket</a></li>
+                        <li><a href="../pages/tennis.html">Tennis</a></li>
+
+                    </ul>
+                </li>
+                                    <li class="dropdown">
+                    <a href="..#" class="dropdown-toggle">Events</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../pages/upcoming-events.html">Upcoming Events</a></li>
+                        <li><a href="../pages/past-events.html">Past Events</a></li>
+                    </ul>
+                </li>
+                <li><a href="../pages/gallery.html">Gallery</a></li>
+                <li><a href="../pages/resources.html">Resources</a></li>
+                <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="../pages/login.html" class="btn btn-login">Login</a>
+                <a href="../pages/register.html" class="btn btn-register">Register</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <div class="header-underline"></div>
+            <p>For any inquiries, please reach out to the LBEF Sports Department.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions about our sports programs or upcoming events? Our team is here to guide you and provide all the details you need.</p>
+
+                    <div class="info-items">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p><a href="https://www.google.com/maps/search/?api=1&query=LBEF+Campus,+Kathmandu,+Nepal" target="_blank">LBEF Campus, Kathmandu, Nepal</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                    <a href="tel:+97714544356">01-4544356</a>,
+                                    <a href="tel:+97714511805">01-4511805</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p><a href="mailto:sports@lbef.edu.np">sports@lbef.edu.np</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>Office Hours</h3>
+                                <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                                <p>Saturday: 9:00 AM - 1:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h3>Connect With Us</h3>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/lbefcampus/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="https://www.linkedin.com/company/lbefcampus/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://www.instagram.com/lbefcollege/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.youtube.com/@lbefcampus" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <form id="contactForm" onsubmit="return validateForm()">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="sports">Sports Programs</option>
+                                <option value="events">Events & Tournaments</option>
+                                <option value="membership">Membership</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.2404190303024!2d85.3422!3d27.7072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDQyJzI1LjkiTiA4NcKwMjAnMzEuOSJF!5e0!3m2!1sen!2snp!4v1629789012345!5m2!1sen!2snp"
+                width="100%"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+     <!-- Footer Section -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="../pages/history.html">About Us</a></li>
+                <li><a href="../pages/upcoming-events.html">Events</a></li>
+                <li><a href="../pages/gallery.html">Gallery</a></li>
+                <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Sports Categories</h3>
+            <ul>
+                <li><a href="../pages/football.html">Football</a></li>
+                <li><a href="../pages/basketball.html">Basketball</a></li>
+                <li><a href="../pages/volleyball.html">Volleyball</a></li>
+                <li><a href="../pages/cricket.html">Cricket</a></li>
+                <li><a href="../pages/tennis.html">Tennis</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Connect With Us</h3>
+            <div class="social-links">
+                <a href="https://www.facebook.com/lbefcampus/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.linkedin.com/company/lbefcampus/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/lbefcollege/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@lbefcampus" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>
+                <i class="fas fa-map-marker-alt"></i>
+                <a href="https://www.google.com/maps/search/?api=1&query=LBEF+Campus,+Kathmandu,+Nepal" target="_blank">LBEF Campus, Kathmandu, Nepal</a><br>
+                <i class="fas fa-phone"></i>
+                <strong> Phone:</strong>
+                <a href="tel:+97714544356">01-4544356</a>,
+                <a href="tel:+97714511805">01-4511805</a><br>
+                <i class="fas fa-envelope"></i> <a href="sports@lbef.edu.np">sports@lbef.edu.np</a>
+            </p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 LBEF College Sports. All rights reserved.</p>
+    </div>
+</footer>
+
+    <!-- JavaScript -->
+    <script src="../js/loadNavigation.js"></script>
+    <script src="../js/loadFooter.js"></script>
+    <script src="../js/contact.js"></script>
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

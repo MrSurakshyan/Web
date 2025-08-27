@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LBEF Sports Gallery - Capturing moments of excellence">
+    <title>Gallery | LBEF Sports</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/gallery.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+<header>
+    <nav class="navbar sticky">
+        <div class="nav-brand">
+            <a href="../index.html">
+                <img src="../assets/images/logo.png" alt="LBEF Campus Logo" class="logo">
+            </a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Toggle Navigation">
+            <span class="hamburger"></span>
+        </button>
+
+        <div class="nav-menu">
+            <ul class="nav-list">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">About</a>
+                    <ul class="dropdown-menu">
+                                            <li><a href="../pages/history.html">History</a></li>
+                    <li><a href="../pages/vision.html">Vision & Mission</a></li>
+                    <li><a href="../pages/committee.html">Committee</a></li>
+                    </ul>
+                </li>
+                                    <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Sports</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../pages/football.html">Football</a></li>
+                        <li><a href="../pages/basketball.html">Basketball</a></li>
+                        <li><a href="../pages/volleyball.html">Volleyball</a></li>
+                        <li><a href="../pages/cricket.html">Cricket</a></li>
+                        <li><a href="../pages/tennis.html">Tennis</a></li>
+
+                    </ul>
+                </li>
+                                    <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Events</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../pages/upcoming-events.html">Upcoming Events</a></li>
+                        <li><a href="../pages/past-events.html">Past Events</a></li>
+                    </ul>
+                </li>
+                <li><a href="../pages/gallery.html">Gallery</a></li>
+                <li><a href="../pages/resources.html">Resources</a></li>
+                <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="../pages/login.html" class="btn btn-login">Login</a>
+                <a href="../pages/register.html" class="btn btn-register">Register</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Sports Gallery</h1>
+            <div class="header-underline"></div>
+            <p>Capturing the spirit and achievements of LBEF sports</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <!-- Gallery Categories -->
+            <div class="gallery-categories">
+                <button class="category-btn active" data-category="all">All Photos</button>
+                <button class="category-btn" data-category="football">Football</button>
+                <button class="category-btn" data-category="basketball">Basketball</button>
+                <button class="category-btn" data-category="volleyball">Volleyball</button>
+                <button class="category-btn" data-category="cricket">Cricket</button>
+                <button class="category-btn" data-category="tennis">Tennis</button>
+                <button class="category-btn" data-category="events">Events</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Football Category -->
+                <div class="gallery-item" data-category="football">
+                    <img src="../assets/images/football.jpg" alt="Football Match">
+                    <div class="item-overlay">
+                        <h3>Championship Final</h3>
+                        <p>15 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+
+                <!-- Basketball Category -->
+                <div class="gallery-item" data-category="basketball">
+                    <img src="../assets/images/basketball.jpg" alt="Basketball Tournament">
+                    <div class="item-overlay">
+                        <h3>Basketball League</h3>
+                        <p>24 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+
+                <!-- Cricket Category -->
+                <div class="gallery-item" data-category="cricket">
+                    <img src="../assets/images/cricket.jpg" alt="Cricket Match">
+                    <div class="item-overlay">
+                        <h3>T20 Tournament</h3>
+                        <p>32 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+
+                <!-- Events Category -->
+                <div class="gallery-item" data-category="events">
+                    <img src="../assets/images/achievements/register-bg.jpg" alt="Awards Ceremony">
+                    <div class="item-overlay">
+                        <h3>Annual Sports Meet</h3>
+                        <p>45 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+
+                <!-- More Football Photos -->
+                <div class="gallery-item" data-category="football">
+                    <img src="../assets/images/achievements/football-intercollege.jpg" alt="Football Training">
+                    <div class="item-overlay">
+                        <h3>Team Spirit</h3>
+                        <p>18 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+
+                <!-- More Basketball Photos -->
+                <div class="gallery-item" data-category="basketball">
+                    <img src="../assets/images/achievements/basketball-tournament.jpg" alt="Basketball Team Huddle">
+                    <div class="item-overlay">
+                        <h3>Training Sessions</h3>
+                        <p>20 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+
+                <!-- More Volleyball Photos -->
+                <div class="gallery-item" data-category="volleyball">
+                    <img src="../assets/images/achievements/volleyball-team.jpg" alt="Basketball Team Huddle">
+                    <div class="item-overlay">
+                        <h3>Training Sessions</h3>
+                        <p>20 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+                <!-- More Cricket Photos -->
+                <div class="gallery-item" data-category="cricket">
+                    <img src="../assets/images/achievements/cricket-championship.jpg" alt="Cricket Match Highlights">
+                    <div class="item-overlay">
+                        <h3>Match Highlights</h3>
+                        <p>28 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+
+                <!-- More Tennis Photos -->
+                <div class="gallery-item" data-category="tennis">
+                    <img src="../assets/images/achievements/tennis-tournament.jpg" alt="Basketball Team Huddle">
+                    <div class="item-overlay">
+                        <h3>Match Highlights</h3>
+                        <p>20 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+
+                <!-- More Events Photos -->
+                <div class="gallery-item" data-category="events">
+                    <img src="../assets/images/opening-ceremony.jpg" alt="Opening Ceremony">
+                    <div class="item-overlay">
+                        <h3>Opening Ceremony</h3>
+                        <p>36 PHOTOS</p>
+                        <a href="#" class="view-album">View Album</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Footer Section -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="../pages/history.html">About Us</a></li>
+                <li><a href="../pages/upcoming-events.html">Events</a></li>
+                <li><a href="../pages/gallery.html">Gallery</a></li>
+                <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Sports Categories</h3>
+            <ul>
+                <li><a href="../pages/football.html">Football</a></li>
+                <li><a href="../pages/basketball.html">Basketball</a></li>
+                <li><a href="../pages/volleyball.html">Volleyball</a></li>
+                <li><a href="../pages/cricket.html">Cricket</a></li>
+                <li><a href="../pages/tennis.html">Tennis</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Connect With Us</h3>
+            <div class="social-links">
+                <a href="https://www.facebook.com/lbefcampus/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.linkedin.com/company/lbefcampus/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/lbefcollege/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@lbefcampus" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>
+                <i class="fas fa-map-marker-alt"></i>
+                <a href="https://www.google.com/maps/search/?api=1&query=LBEF+Campus,+Kathmandu,+Nepal" target="_blank">LBEF Campus, Kathmandu, Nepal</a><br>
+                <i class="fas fa-phone"></i>
+                <strong> Phone:</strong>
+                <a href="tel:+97714544356">01-4544356</a>,
+                <a href="tel:+97714511805">01-4511805</a><br>
+                <i class="fas fa-envelope"></i> <a href="sports@lbef.edu.np">sports@lbef.edu.np</a>
+            </p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 LBEF College Sports. All rights reserved.</p>
+    </div>
+</footer>
+
+
+    <!-- JavaScript -->
+    <script src="../js/loadNavigation.js"></script>
+    <script src="../js/loadFooter.js"></script>
+    <script src="../js/gallery.js"></script>
+    <script src="../js/main.js"></script>
+
+</body>
+</html>
